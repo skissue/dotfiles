@@ -8,15 +8,15 @@
 {
   melpa = {
     pname = "melpa";
-    version = "30644f41be6a112c3c6054031b5f6d0ceba9f43b";
+    version = "3e9b8d968fa7d968d47422587e4d68339845d491";
     src = fetchFromGitHub {
       owner = "melpa";
       repo = "melpa";
-      rev = "30644f41be6a112c3c6054031b5f6d0ceba9f43b";
+      rev = "3e9b8d968fa7d968d47422587e4d68339845d491";
       fetchSubmodules = false;
-      sha256 = "sha256-56abyfLXyV97frL5243XMwiTkXVGIfL2yQk6CtRVVoo=";
+      sha256 = "sha256-GXHsSZpWwAoTUtaepIsMjYJ9g3kzBN6H3W3xGbswv7E=";
     };
-    date = "2026-11-26";
+    date = "2026-11-29";
   };
   revealjs = {
     pname = "revealjs";
