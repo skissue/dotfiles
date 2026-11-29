@@ -876,11 +876,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795964774,
-        "narHash": "sha256-0MfOio9d2zo9aCpdVL9vDSuuZoZM51aCa0HY7aS+wUs=",
+        "lastModified": 1795986840,
+        "narHash": "sha256-OjfzJ2Jyfh7a6iVGGsKRrfTKmsBRByByspfaMpCH/u8=",
         "ref": "refs/heads/main",
-        "rev": "9226d134476d178464a28d75b940d875389bffa4",
-        "revCount": 71,
+        "rev": "09bc9d58ac2335fea4457f83d83301319af62d67",
+        "revCount": 74,
         "type": "git",
         "url": "ssh://ad@prowler/home/ad/git/rbsgo"
       },
