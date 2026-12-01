@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795937351,
-        "narHash": "sha256-TMlhe810gEx2covvJQvgmNPYZD+bjZOa1dSbAZieNbU=",
+        "lastModified": 1796133818,
+        "narHash": "sha256-/VTCl0f3b5JImYH0OpLbjvafoooJMbrdIeHeFUL+QdI=",
         "owner": "skissue",
         "repo": "amp-flake",
-        "rev": "cbe8f3b28979a1aba2ad979e52321fe3b7059b1b",
+        "rev": "18ce8b5c04cb22f226f7a47ea2aaa7e6b862b6db",
         "type": "github"
       },
       "original": {
