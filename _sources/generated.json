@@ -13,12 +13,12 @@
             "name": null,
             "owner": "melpa",
             "repo": "melpa",
-            "rev": "993e4d57d0b6e5e20879ca1f61c7483accae96cb",
-            "sha256": "sha256-tDqrSlTGDpOZuiOWRNZP0kspn08MfsLYvGdpGZOKFIc=",
+            "rev": "c27991f24bb53623817778c3ca6112053ddab874",
+            "sha256": "sha256-nynS3kfIWhbRvzYz8dOkDJzg+Mf77qpxFbkp2Eo9KYE=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "993e4d57d0b6e5e20879ca1f61c7483accae96cb"
+        "version": "c27991f24bb53623817778c3ca6112053ddab874"
     },
     "revealjs": {
         "cargoLock": null,

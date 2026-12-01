@@ -8,13 +8,13 @@
 {
   melpa = {
     pname = "melpa";
-    version = "993e4d57d0b6e5e20879ca1f61c7483accae96cb";
+    version = "c27991f24bb53623817778c3ca6112053ddab874";
     src = fetchFromGitHub {
       owner = "melpa";
       repo = "melpa";
-      rev = "993e4d57d0b6e5e20879ca1f61c7483accae96cb";
+      rev = "c27991f24bb53623817778c3ca6112053ddab874";
       fetchSubmodules = false;
-      sha256 = "sha256-tDqrSlTGDpOZuiOWRNZP0kspn08MfsLYvGdpGZOKFIc=";
+      sha256 = "sha256-nynS3kfIWhbRvzYz8dOkDJzg+Mf77qpxFbkp2Eo9KYE=";
     };
     date = "2026-11-29";
   };
